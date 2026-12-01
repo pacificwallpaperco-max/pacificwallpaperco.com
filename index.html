@@ -46,19 +46,69 @@
         "name": "Pacific Wallpaper Co.",
         "description": "Professional wallpaper installation and smooth wall preparation in Orange County, California.",
         "url": "https://pacificwallpaperco.com",
+        "sameAs": ["https://www.instagram.com/pacificwallpaperco"],
         "telephone": "+1-657-340-6396",
         "email": "pacificwallpaperco@gmail.com",
-        "areaServed": {
-            "@type": "City",
-            "name": "Orange County",
-            "containedInPlace": {
-                "@type": "State",
-                "name": "California"
+        "areaServed": [
+            {
+                "@type": "City",
+                "name": "Costa Mesa",
+                "containedInPlace": {"@type": "State", "name": "California"}
+            },
+            {
+                "@type": "City",
+                "name": "Anaheim",
+                "containedInPlace": {"@type": "State", "name": "California"}
+            },
+            {
+                "@type": "City",
+                "name": "Newport Beach",
+                "containedInPlace": {"@type": "State", "name": "California"}
+            },
+            {
+                "@type": "City",
+                "name": "Irvine",
+                "containedInPlace": {"@type": "State", "name": "California"}
+            },
+            {
+                "@type": "City",
+                "name": "Santa Ana",
+                "containedInPlace": {"@type": "State", "name": "California"}
+            },
+            {
+                "@type": "City",
+                "name": "Huntington Beach",
+                "containedInPlace": {"@type": "State", "name": "California"}
+            },
+            {
+                "@type": "City",
+                "name": "Laguna Beach",
+                "containedInPlace": {"@type": "State", "name": "California"}
+            },
+            {
+                "@type": "City",
+                "name": "Dana Point",
+                "containedInPlace": {"@type": "State", "name": "California"}
+            },
+            {
+                "@type": "City",
+                "name": "Mission Viejo",
+                "containedInPlace": {"@type": "State", "name": "California"}
+            },
+            {
+                "@type": "City",
+                "name": "Lake Forest",
+                "containedInPlace": {"@type": "State", "name": "California"}
+            },
+            {
+                "@type": "City",
+                "name": "Ventura",
+                "containedInPlace": {"@type": "State", "name": "California"}
             }
-        },
+        ],
         "priceRange": "$$",
         "openingHours": ["Mo-Sa 08:00-18:00"],
-        "serviceType": ["Wallpaper Installation", "Smooth Wall Preparation"],
+        "serviceType": ["Wallpaper Installation", "Smooth Wall Preparation", "Wall Mural Installation", "Commercial Wallpaper Installation"],
         "hasOfferCatalog": {
             "@type": "OfferCatalog",
             "name": "Wallpaper Services",
@@ -96,6 +146,72 @@
             "reviewCount": "47"
         }
     }
+    </script>
+
+    <!-- FAQ Schema -->
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+        {
+            "@type": "Question",
+            "name": "How much does wallpaper installation cost in Southern California?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The cost depends on the size of the walls, the type of wallpaper and the condition of the walls. Text us a photo of your wall and we will give you a free preliminary estimate; you will get an exact quote once we see the project details."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "How do I get a free estimate?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Text a photo of your wall to +1 (657) 340-6396, call us, or send the form on this page — only your name and phone number are required. The preliminary estimate is free."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Which areas do you serve?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "We install wallpaper across Orange County and Southern California, including Newport Beach, Costa Mesa, Irvine, Anaheim, Santa Ana, Huntington Beach, Laguna Beach, Dana Point, Mission Viejo and Lake Forest."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "What types of wallpaper do you install?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "We install traditional and textured wallpaper, large-scale wall murals, and vinyl and commercial-grade wallcoverings. Our portfolio includes master bedrooms, powder rooms, living rooms and commercial interiors."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Do you prepare the walls before installation?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Smooth wall preparation is part of our work: we create a clean, smooth and properly primed surface before installation, so seams stay clean and the finish lasts."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Do you take commercial projects?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. We install wallpaper in homes and commercial spaces — our portfolio includes a Roche Bobois showroom and other commercial interiors in Southern California."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "How long does a wallpaper installation project take?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "It depends on the size of the room, the material and the condition of the walls. We schedule on time and keep the job site clean; when you request an estimate, we will give you a timeline for your project together with the quote."
+            }
+        }
+    ]
+}
     </script>
 
     <style>
@@ -171,6 +287,7 @@ gtag('config', 'AW-18323849893');
                     <a href="#videos" class="hover:text-teal-600 transition">Videos</a>
                     <a href="#areas" class="hover:text-teal-600 transition">Service Areas</a>
                     <a href="#reviews" class="hover:text-teal-600 transition">Reviews</a>
+                    <a href="#faq" class="hover:text-teal-600 transition">FAQ</a>
                     <a href="#contact" class="hover:text-teal-600 transition">Contact</a>
                     <a href="https://www.instagram.com/pacificwallpaperco/" class="hover:text-teal-600 transition" target="_blank" rel="noopener noreferrer">Instagram</a>
                 </nav>
@@ -365,6 +482,46 @@ Request a Free Estimate
 
                 <div id="reviews-grid" class="grid md:grid-cols-3 gap-8 mb-12">
                     <!-- Rendered by JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="py-20 bg-slate-50" id="faq" role="region" aria-label="Frequently asked questions">
+            <div class="container mx-auto px-4">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
+                    <p class="text-slate-600 max-w-2xl mx-auto">Quick answers about wallpaper installation, estimates and service areas in Southern California.</p>
+                </div>
+                <div class="max-w-3xl mx-auto space-y-4">
+                    <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-6">
+                        <h3 class="text-lg font-semibold text-slate-900 mb-2">How much does wallpaper installation cost in Southern California?</h3>
+                        <p class="text-slate-600">The cost depends on the size of the walls, the type of wallpaper and the condition of the walls. Text us a photo of your wall and we will give you a free preliminary estimate; you will get an exact quote once we see the project details.</p>
+                    </div>
+                    <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-6">
+                        <h3 class="text-lg font-semibold text-slate-900 mb-2">How do I get a free estimate?</h3>
+                        <p class="text-slate-600">Text a photo of your wall to +1 (657) 340-6396, call us, or send the form on this page — only your name and phone number are required. The preliminary estimate is free.</p>
+                    </div>
+                    <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-6">
+                        <h3 class="text-lg font-semibold text-slate-900 mb-2">Which areas do you serve?</h3>
+                        <p class="text-slate-600">We install wallpaper across Orange County and Southern California, including Newport Beach, Costa Mesa, Irvine, Anaheim, Santa Ana, Huntington Beach, Laguna Beach, Dana Point, Mission Viejo and Lake Forest.</p>
+                    </div>
+                    <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-6">
+                        <h3 class="text-lg font-semibold text-slate-900 mb-2">What types of wallpaper do you install?</h3>
+                        <p class="text-slate-600">We install traditional and textured wallpaper, large-scale wall murals, and vinyl and commercial-grade wallcoverings. Our portfolio includes master bedrooms, powder rooms, living rooms and commercial interiors.</p>
+                    </div>
+                    <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-6">
+                        <h3 class="text-lg font-semibold text-slate-900 mb-2">Do you prepare the walls before installation?</h3>
+                        <p class="text-slate-600">Yes. Smooth wall preparation is part of our work: we create a clean, smooth and properly primed surface before installation, so seams stay clean and the finish lasts.</p>
+                    </div>
+                    <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-6">
+                        <h3 class="text-lg font-semibold text-slate-900 mb-2">Do you take commercial projects?</h3>
+                        <p class="text-slate-600">Yes. We install wallpaper in homes and commercial spaces — our portfolio includes a Roche Bobois showroom and other commercial interiors in Southern California.</p>
+                    </div>
+                    <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-6">
+                        <h3 class="text-lg font-semibold text-slate-900 mb-2">How long does a wallpaper installation project take?</h3>
+                        <p class="text-slate-600">It depends on the size of the room, the material and the condition of the walls. We schedule on time and keep the job site clean; when you request an estimate, we will give you a timeline for your project together with the quote.</p>
+                    </div>
                 </div>
             </div>
         </section>
