@@ -528,6 +528,16 @@ const timeout = setTimeout(() => controller.abort(), 20000);
 try {
 const data = new FormData(estimateForm);
 data.set('_subject', 'Website Estimate Request');
+const leadParams = new URLSearchParams(window.location.search);
+const gclid = leadParams.get('gclid');
+data.set('lead_source', gclid ? 'Google Ads' :
+  (leadParams.get('utm_source') || document.referrer || 'direct / unknown'));
+if (gclid) data.set('gclid', gclid);
+['utm_source','utm_medium','utm_campaign','utm_term'].forEach(function (key) {
+  const value = leadParams.get(key);
+  if (value) data.set(key, value);
+});
+data.set('landing_page', window.location.pathname);
 const response = await fetch(estimateForm.action, {
 method: 'POST',
 body: data,
